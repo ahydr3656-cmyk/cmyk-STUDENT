@@ -1,0 +1,13 @@
+body {
+    padding: calc(10px * var(--scale-factor));
+    font-size: calc(var(--base-font-size) * var(--scale-factor));
+}
+
+.header h1 {
+    font-size: calc(20px * var(--scale-factor));
+}
+
+.table-wrapper td {
+    padding: calc(3px * var(--scale-factor)) calc(2px * var(--scale-factor));
+    font-size: calc(var(--table-font-size) * var(--scale-factor));
+}

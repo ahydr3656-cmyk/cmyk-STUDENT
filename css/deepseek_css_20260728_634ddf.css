@@ -1,0 +1,8 @@
+:root {
+    --scale-factor: 1;
+    --base-font-size: 14px;
+    --header-height: 50px;
+    --table-font-size: 12px;
+    --cell-size: 28px;
+    --spacing: 8px;
+}
